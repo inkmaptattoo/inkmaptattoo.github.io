@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>InkyRoad, la mappa dei tatuatori italiani</title>
+  <meta name="description" content="Cerca studi e tatuatori sulla mappa d'Italia, guarda i loro lavori e scrivi allo studio. Prova InkyRoad online e mettila sulla schermata del telefono.">
+  <meta name="theme-color" content="#93cbc6">
+  <meta property="og:title" content="InkyRoad, la mappa dei tatuatori italiani">
+  <meta property="og:description" content="Cerca studi e tatuatori sulla mappa d'Italia e guarda i loro lavori.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <link rel="icon" type="image/png" href="img/icona-180.png">
+  <link rel="apple-touch-icon" href="img/icona-180.png">
+  <link rel="preload" href="font/pirataone.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+  <header class="mare">
+    <div class="riga testata">
+      <a class="marchio" href="#inizio" aria-label="InkyRoad, inizio pagina">Inky<span>Road</span></a>
+      <a class="testo-link" href="#telefono">Mettila sul telefono</a>
+    </div>
+    <div class="riga apertura" id="inizio">
+      <div class="dire">
+        <h1>I tatuatori d'Italia su una mappa del tesoro</h1>
+        <p class="intro">Cerchi uno studio nella tua città, guardi i lavori di chi ci tatua e gli scrivi. Se sei un tatuatore, hai il tuo profilo con le tue foto.</p>
+        <p class="azioni"><a class="tasto pieno" data-app href="/inkmap/">Prova l'app</a> <a class="tasto" href="#telefono">Mettila sul telefono</a></p>
+        <p class="piccolo">È gratis e funziona dal browser. Siamo in versione di prova: gli studi arrivano un po' alla volta.</p>
+      </div>
+      <div class="scena">
+        <svg class="nave" viewBox="-50 -64 100 88" aria-hidden="true"><g class="ship-art">
+    <ellipse cx="0" cy="12" rx="34" ry="6" fill="#1d4f6b" opacity=".25"/>
+    <path class="ship-wave" d="M-38 11 C-30 5 -22 17 -14 11 C-6 5 2 17 10 11 C18 5 26 17 34 11" fill="none" stroke="#2b6d8f" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-30 -4 L-44 -12" stroke="#2b1a10" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-6 -4 V-58 M14 -4 V-42" stroke="#2b1a10" stroke-width="3.2" stroke-linecap="round"/>
+    <path class="ship-flag" d="M-6 -58 L10 -53.5 L-6 -49Z" fill="#111" stroke="#2b1a10" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-21 -47 C-15 -39 -15 -29 -21 -21 L9 -21 C3 -29 3 -39 9 -47Z" fill="#fff4dc" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-22 -18 C-17 -15 -17 -11 -22 -8 L10 -8 C5 -11 5 -15 10 -18Z" fill="#fff4dc" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M4 -37 C9 -31 9 -25 4 -19 L25 -19 C20 -25 20 -31 25 -37Z" fill="#fff4dc" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="-6" cy="-34" r="4.6" fill="#2b1a10"/><circle cx="-7.7" cy="-34.6" r="1.2" fill="#fff4dc"/><circle cx="-4.3" cy="-34.6" r="1.2" fill="#fff4dc"/>
+    <path d="M-12 -27 L0 -24 M0 -27 L-12 -24" stroke="#2b1a10" stroke-width="2" stroke-linecap="round"/>
+    <rect x="16" y="-31" width="5" height="5" fill="#f2b632" stroke="#2b1a10" stroke-width="1.4" transform="rotate(12 18 -28)"/>
+    <path d="M17 -4 L17 -13 L32 -13 L30 -4Z" fill="#a0693a" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-31 -5 L31 -5 L25 8 C10 13 -10 13 -25 8Z" fill="#8b5a2b" stroke="#2b1a10" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-28 0.5 H28" stroke="#f2b632" stroke-width="2.6"/>
+    <circle cx="-14" cy="5" r="1.9" fill="#2b1a10"/><circle cx="-2" cy="5.5" r="1.9" fill="#2b1a10"/><circle cx="10" cy="5" r="1.9" fill="#2b1a10"/>
+  </g></svg>
+        <figure class="cell"><img src="img/mappa.jpg" width="692" height="1498" alt="La mappa di InkyRoad: l'Italia disegnata con i puntini arancioni degli studi, la nave pirata e le tende delle convention"></figure>
+      </div>
+    </div>
+    <svg class="riva" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path class="r1" d="M0 52 C90 24 150 70 260 48 S430 18 540 46 S720 74 850 44 S1040 20 1150 50 S1330 72 1440 40 V90 H0Z"/><path class="r2" d="M0 64 C90 36 150 82 260 60 S430 30 540 58 S720 86 850 56 S1040 32 1150 62 S1330 84 1440 52 V90 H0Z"/></svg>
+  </header>
+
+  <main class="terra">
+    <section class="riga telefono" id="telefono">
+      <h2>Mettila sulla schermata del telefono</h2>
+      <p class="intro">InkyRoad non è ancora negli store. In tre passi hai comunque la sua icona accanto alle altre app, e si apre a tutto schermo.</p>
+
+      <div class="avviso" id="dentro-app" hidden>
+        <p><b>Stai guardando questa pagina dentro un'altra app.</b> Da qui l'icona non si può aggiungere. Copia l'indirizzo e aprilo in <span id="browser-giusto">Safari o Chrome</span>.</p>
+        <button class="tasto" type="button" id="copia">Copia l'indirizzo</button>
+      </div>
+
+      <div class="scelta" role="tablist" aria-label="Che telefono hai?">
+        <button type="button" role="tab" id="t-iphone" aria-controls="p-iphone" aria-selected="true">iPhone</button>
+        <button type="button" role="tab" id="t-android" aria-controls="p-android" aria-selected="false" tabindex="-1">Android</button>
+      </div>
+
+      <ol class="passi" id="p-iphone" role="tabpanel" aria-labelledby="t-iphone">
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo" x="14" y="14" width="172" height="102" rx="16"/><rect class="barra" x="30" y="74" width="140" height="26" rx="13"/><circle class="mira" cx="100" cy="87" r="21"/><g class="segno"><path d="M100 90V75M94.5 80.500l5.5-5.5 5.5 5.5"/><path d="M93 84h-2.500v14h19V84H107"/></g></svg>
+          <h3>Apri l'app con Safari e tocca Condividi</h3>
+          <p>È il quadrato con la freccia in su. Se non lo vedi, tocca prima i tre puntini. <a data-app href="/inkmap/">Apri l'app</a></p>
+        </li>
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo" x="14" y="14" width="172" height="102" rx="16"/><rect class="voce" x="30" y="28" width="140" height="20" rx="7"/><rect class="voce scelta-voce" x="24" y="54" width="152" height="28" rx="9"/><text x="34" y="72">Aggiungi a Home</text><g class="segno"><rect x="152" y="61" width="14" height="14" rx="3.5"/><path d="M159 64.500v7M155.5 68h7"/></g><rect class="voce" x="30" y="88" width="140" height="18" rx="7"/></svg>
+          <h3>Scegli «Aggiungi alla schermata Home»</h3>
+          <p>Scorri l'elenco verso il basso finché la trovi.</p>
+        </li>
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo cielo" x="14" y="14" width="172" height="102" rx="16"/><g class="altre"><rect x="32" y="30" width="30" height="30" rx="8"/><rect x="138" y="30" width="30" height="30" rx="8"/><rect x="32" y="76" width="30" height="30" rx="8"/><rect x="138" y="76" width="30" height="30" rx="8"/></g><image href="img/icona-180.png" x="73" y="32" width="54" height="54" clip-path="inset(0 round 13px)"/><text class="centro" x="100" y="104">InkyRoad</text></svg>
+          <h3>Tocca Aggiungi</h3>
+          <p>L'icona compare tra le tue app. La prima volta entra di nuovo con email e password: poi se lo ricorda.</p>
+        </li>
+      </ol>
+
+      <ol class="passi" id="p-android" role="tabpanel" aria-labelledby="t-android" hidden>
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo" x="14" y="14" width="172" height="102" rx="16"/><rect class="barra" x="30" y="30" width="112" height="26" rx="13"/><circle class="mira" cx="160" cy="43" r="19"/><g class="punti"><circle cx="160" cy="35" r="2.6"/><circle cx="160" cy="43" r="2.6"/><circle cx="160" cy="51" r="2.6"/></g></svg>
+          <h3>Apri l'app con Chrome e tocca i tre puntini</h3>
+          <p>Sono in alto a destra, accanto all'indirizzo. <a data-app href="/inkmap/">Apri l'app</a></p>
+        </li>
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo" x="14" y="14" width="172" height="102" rx="16"/><rect class="voce" x="30" y="28" width="140" height="20" rx="7"/><rect class="voce scelta-voce" x="24" y="54" width="152" height="28" rx="9"/><text x="34" y="72">Aggiungi a Home</text><rect class="voce" x="30" y="88" width="140" height="18" rx="7"/></svg>
+          <h3>Scegli «Aggiungi a schermata Home»</h3>
+          <p>Su alcuni telefoni si chiama «Installa app».</p>
+        </li>
+        <li>
+          <svg viewBox="12 12 176 106" aria-hidden="true"><rect class="sfondo cielo" x="14" y="14" width="172" height="102" rx="16"/><g class="altre"><circle cx="47" cy="45" r="15"/><circle cx="153" cy="45" r="15"/><circle cx="47" cy="91" r="15"/><circle cx="153" cy="91" r="15"/></g><image href="img/icona-180.png" x="73" y="32" width="54" height="54" clip-path="circle(50%)"/><text class="centro" x="100" y="104">InkyRoad</text></svg>
+          <h3>Conferma con Installa o Aggiungi</h3>
+          <p>L'icona compare tra le tue app, pronta da toccare.</p>
+        </li>
+      </ol>
+
+      <div class="dal-computer" id="dal-computer" hidden>
+        <div id="qr"></div>
+        <p><b>Sei al computer?</b> Inquadra il codice con la fotocamera del telefono: si apre questa pagina, con le istruzioni giuste per il tuo.</p>
+      </div>
+    </section>
+
+    <section class="riga dentro">
+      <figure class="cell"><img src="img/profilo.jpg" width="692" height="1498" loading="lazy" alt="Il profilo di un tatuatore su InkyRoad, con copertina dei lavori, stili e tasti Instagram e TikTok"><figcaption>Profilo di esempio</figcaption></figure>
+      <div class="colonne">
+        <div>
+          <h2>Se cerchi un tatuaggio</h2>
+          <ul>
+            <li>Trovi gli studi vicino a te, o in qualunque regione d'Italia.</li>
+            <li>Guardi i lavori e cerchi un tatuatore per nome, stile o Instagram.</li>
+            <li>Scrivi allo studio e prenoti un appuntamento.</li>
+            <li>Vedi dove sono le convention e chi ci tatua.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Se tatui</h2>
+          <ul>
+            <li>Ti registri e hai subito il tuo profilo, anche senza uno studio.</li>
+            <li>Carichi le foto dei tuoi lavori con un tasto solo.</li>
+            <li>Colleghi Instagram, TikTok e Facebook.</li>
+            <li>Se hai uno studio lo registri, e dopo la verifica è sulla mappa.</li>
+          </ul>
+        </div>
+        <p class="azioni"><a class="tasto pieno" data-app href="/inkmap/">Prova l'app</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fondo">
+    <div class="riga"><p class="marchio">Inky<span>Road</span></p><p>Versione di prova. Più avanti la troverai anche su App Store e Google Play.</p></div>
+  </footer>
+  <script src="qr.js"></script>
+  <script src="sito.js"></script>
+</body>
+</html>
