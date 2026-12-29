@@ -96,3 +96,14 @@ a { color: inherit; text-underline-offset: 3px; }
   .dentro .cell { order: 2; justify-self: center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .nave { animation: none; } }
+
+/* pagine da leggere: privacy, regole, elimina-account, assistenza (strumenti/pagine-legali.pl) */
+.foglio { background: var(--carta); }
+.lettura { max-width: 720px; }
+main.lettura { padding: 34px 0 40px; }
+.lettura h1 { font-size: clamp(38px, 6vw, 58px); }
+.lettura h2 { font-family: 'Fredoka', system-ui, sans-serif; font-size: 22px; font-weight: 600; line-height: 1.25; letter-spacing: 0; margin: 30px 0 8px; }
+.lettura p + p, .lettura ul + p, .lettura ol + p, .lettura h1 + p { margin-top: 12px; }
+.lettura ul, .lettura ol { margin: 8px 0 0; padding-left: 24px; }
+.lettura li { margin: 6px 0; }
+.piede { padding: 20px 0 40px; border-top: 3px solid var(--inchiostro); }
